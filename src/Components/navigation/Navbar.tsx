@@ -13,21 +13,23 @@ function Navbar() {
       <div className="navbar-logo">
         <img src={logo} alt={"image not found"} />
       </div>
-      {navItems.map((item) =>
-        item.type === "scroll" ? (
-          <a key={item.target} href={`#${item.target}`}>
-            {item.name}
-          </a>
-        ) : (
-          <NavLink key={item.target} to={item.target}>
-            {item.name}
-          </NavLink>
-        ),
-      )}
-      <Button variant="outlined" className="btn-talk" aria-pressed={true}>
-        Lets Talk
-        <FaRegMessage />
-      </Button>
+      <div className="navbar-content">
+        {navItems.map((item) =>
+          item.type === "scroll" ? (
+            <a key={item.target} href={`#${item.target}`}>
+              {item.name}
+            </a>
+          ) : (
+            <NavLink key={item.target} to={item.target}>
+              {item.name}
+            </NavLink>
+          ),
+        )}
+        <Button variant="outlined" className="btn-talk">
+          Lets Talk
+          <FaRegMessage />
+        </Button>
+      </div>
     </nav>
   );
 }
