@@ -1,9 +1,11 @@
 import Navbar from "./Components/navigation/Navbar.tsx";
+import TypeWriter from "./Components/typeWriter/TypeWriter.tsx";
 
 function App() {
   return (
     <>
       <Navbar />
+      <TypeWriter />
       <section style={{ height: "50vh", background: "#eee" }}>
         <h1>Home Section</h1>
       </section>
