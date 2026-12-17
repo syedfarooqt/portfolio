@@ -1,9 +1,9 @@
-import "./App.css";
+import Navbar from "./Components/navigation/Navbar.tsx";
 
 function App() {
   return (
     <>
-      <p>Hello world Updated</p>
+      <Navbar />
     </>
   );
 }

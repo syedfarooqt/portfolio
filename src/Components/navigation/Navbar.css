@@ -1,0 +1,25 @@
+.navbar {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 10px;
+  border: 2px solid;
+  border-radius: 10px;
+  width: 80%;
+  justify-content: space-between;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+}
+
+.navbar-logo img {
+  height: auto;
+  width: 120px;
+  object-fit: contain;
+}
+
+.btn-talk {
+  color: black;
+}
