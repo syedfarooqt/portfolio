@@ -1,0 +1,13 @@
+.dpImage {
+  width: auto;
+  height: 550px;
+  object-fit: contain;
+  display: block;
+  padding: 20px;
+}
+
+.profile-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
