@@ -9,5 +9,65 @@
 .profile-container {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: space-between;
+}
+
+.profile-container p {
+  padding: 0 100px;
+}
+
+.intro1::first-letter {
+  initial-letter: 2;
+}
+
+.intro1 {
+  font-size: 26px;
+  flex: wrap;
+}
+
+.clickButton {
+}
+
+.button {
+  position: relative;
+  color: #ffffff;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.button span {
+  position: absolute;
+  z-index: 2;
+  font-family: "Barlow", sans-serif;
+  font-size: 36px;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.button-content {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  /* flex-direction: column; */
+  justify-content: space-between;
+  align-items: center;
+}
+
+.button-content span:first-child {
+  width: 75%;
+  text-align: center;
+}
+
+.button-content span:last-child {
+  width: 25%;
+  text-align: center;
+}
+
+.clickButton {
+  display: block;
+  width: 380px; /* Adjust width to fit your 36px font cleanly */
+  height: auto;
 }
