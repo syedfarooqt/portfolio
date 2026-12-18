@@ -21,11 +21,13 @@
 }
 
 .intro1 {
-  font-size: 26px;
+  font-size: 20px;
   flex: wrap;
 }
 
 .clickButton {
+  display: block;
+  width: 150px;
 }
 
 .button {
@@ -41,7 +43,7 @@
   position: absolute;
   z-index: 2;
   font-family: "Barlow", sans-serif;
-  font-size: 36px;
+  font-size: 24px;
   padding: 10px;
   font-weight: bold;
 }
@@ -68,6 +70,6 @@
 
 .clickButton {
   display: block;
-  width: 380px; /* Adjust width to fit your 36px font cleanly */
+  width: 380px;
   height: auto;
 }
