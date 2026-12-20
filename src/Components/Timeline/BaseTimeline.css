@@ -1,0 +1,43 @@
+.base-timeline {
+  width: 100%;
+}
+
+.custom-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+
+  background: linear-gradient(135deg, #ff4500, #ffb000);
+}
+
+.base-timeline .ant-timeline-item {
+  padding-bottom: 25px;
+}
+
+.base-timeline .ant-timeline-item-content {
+  margin-inline-start: 35px;
+}
+
+.base-timeline .ant-timeline-item-tail {
+  border-inline-start: 1px solid #cbd0d4;
+}
+
+.custom-dot {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  min-height: 16px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff4500, #ffb000);
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.base-timeline .ant-timeline-item-head-custom {
+  width: 16px;
+  height: 16px;
+  line-height: 16px;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
