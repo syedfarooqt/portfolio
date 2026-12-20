@@ -10,12 +10,6 @@ function App() {
       <div className="profile-container">
         <section>
           <SelfIntro />
-          <p className="intro1">
-            Hi, my name is Syed Farooq and I am Full Stack Developer with Java
-            Springboot and ReactJs as Tech Stack. I’ve have about four and half
-            years total experience have UI developing, programming in production
-            environment and helps debugging team issues.
-          </p>
         </section>
         <img src={dp} className="dpImage" />
       </div>

@@ -9,8 +9,6 @@
   justify-content: space-between;
   flex-wrap: wrap;
   margin: 20px auto;
-  position: sticky;
-  top: 10px;
 }
 
 .navbar.scrolled {
@@ -19,6 +17,8 @@
   width: 100%;
   border-radius: 0;
   border: 0 white;
+  position: sticky;
+  top: 10px;
 }
 
 .navbar a {
